@@ -12,7 +12,7 @@ Demo dashboard for Sales and Profit Margin % KPIs.
 
 The demo CSV file is stored in `data/sales.csv`.
 
-Required columns: Date, Country, SalesAmount, Profit.
+Required columns: Date, Country, SalesAmount, Profit, Margin
 
  
 
